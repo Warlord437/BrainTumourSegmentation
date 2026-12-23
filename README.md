@@ -57,6 +57,10 @@ The [LGG MRI Segmentation](https://www.kaggle.com/datasets/mateuszbuda/lgg-mri-s
 | **Total** | **3,929** |
 | Train / validation / test | 2,838 / 501 / 590 |
 
+<p align="center">
+  <img src="assets/data-distribution.png" alt="Bar chart of slices without tumour (2,556) and with tumour (1,373)" width="60%">
+</p>
+
 A slice is labelled "tumour" if its mask has any non-zero pixel. The split is random: 15% held out for test, then 15% of the rest for validation.
 
 ## How it works
@@ -118,3 +122,7 @@ Download the dataset from Kaggle and change the `glob(...)` path in the "Create 
 
 - Dataset: Mateusz Buda, Ashirbani Saha, Maciej A. Mazurowski, "Association of genomic subtypes of lower-grade gliomas with shape features automatically extracted by a deep learning algorithm", *Computers in Biology and Medicine*, 2019.
 - U-Net: Ronneberger, Fischer and Brox, [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597), MICCAI 2015.
+
+---
+
+Maintained by **Tathagata Saha**, independent AI researcher. [Website](https://personal-website-omega-nine-33.vercel.app) · [GitHub](https://github.com/Warlord437)
